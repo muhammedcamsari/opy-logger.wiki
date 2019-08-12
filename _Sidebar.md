@@ -1,1 +1,1 @@
-DONATe
+Bu paragraf bilgi verir.
