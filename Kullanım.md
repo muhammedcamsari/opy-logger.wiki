@@ -1,0 +1,1 @@
+Kullanımı hakkında bilgi verir.
