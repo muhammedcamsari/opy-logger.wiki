@@ -28,3 +28,13 @@ Aşağıda örnek bir kod satırı bulunmaktadır.
 
 Bu örnek kod satırında, çıktıların dosyaya yazılacağını belirttim: bunu `registration=True` argümanı ile yaptım. `file='/var/log/opylogger.log'` argümanı ile çıktıların yazılacağı konumu belirledim ve `color=False` argümanı ile renklendirmenin kapalı olduğunu söyledim. Tarih bilgileriyle ilgili bir argüman belirlemedim, tarih bilgileri görünecek.
 
+## Appinfo Fonksiyonu
+Bu fonksiyon, Opy-logger'i kullanan uygulama hakkında bilgi vermek için oluşturuldu. 1.x sürümünde bu işlemi init() gerçekleştiriyordu. 2.x serisinde bu fonksiyon kullanılmıyor. 
+
+Bu fonksiyon ile uygulamanın adını, sürümünü, lisansını, geliştirici bilgilerini belirtebilirsiniz. Aşağıdaki tabloda detaylı bilgi verilmiştir.
+
+log değerini Opy-logger olarak belirlediğimiz için log değişkeni ile fonksiyonumuzu aşağıdaki kod satırı ile çalıştırıyoruz.
+
+`log.appinfo()`
+
+Bu şekilde çalıştırdığınızda bir hata ile karşılacaksınız. Çünkü argüman belirtmediniz. Bu fonksiyon en az bir argümana ihtiyaç duyar. 
