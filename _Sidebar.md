@@ -1,1 +1,0 @@
-Bu paragraf bilgi verir.
