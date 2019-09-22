@@ -106,13 +106,27 @@ Aşağıda örnek kod satırları bulunmaktadır.
 ### warning() Fonksiyonu
 Uyarı mesajlarını yazdırmak için kullanılır. Sarı renkle vurgulanmıştır.
 
+Aşağıda örnek kod satırları bulunmaktadır.
 
+`log.warning('Bu bir uyarı mesajıdır.', 'Kategori', True)`
 
 ### critical() Fonksiyonu
-Kalın kırmızı renkle vurgulanmıştır.
+Kritik mesajları yazdırmak için kullanılır. Kalın kırmızı renkle vurgulanmıştır.
+
+Aşağıda örnek kod satırları bulunmaktadır.
+
+`log.critical('Bu bir kritik mesajdır.')`
 
 ### output() Fonksiyonu
-Mor renkle vurgulanmıştır.
+Çıktı mesajlarını yazdırmak için kullanılır. Mor renkle vurgulanmıştır. Bu fonksiyon diğer log modüllerinde bulunmayabilir. Genel amacı, os yada subprocess modüllerindeki çıktıları ekrana yazdırmaktır.
+
+Aşağıda örnek kod satırları bulunmaktadır.
+
+`log.output('Bu ls komutunun çıktısıdır.', date=False)`
 
 ### debug() Fonksiyonu
-Gri renkle vurgulanmıştır.
+Hata ayıklama mesajlarını yazdırmak için kullanılır. Gri renkle vurgulanmıştır.
+
+Aşağıda örnek kod satırları bulunmaktadır.
+
+`log.debug('Bu bir hata ayıklama mesajıdır.', date=False)`
