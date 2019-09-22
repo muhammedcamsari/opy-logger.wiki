@@ -17,3 +17,10 @@ Bu Wiki sayfası Opy-logger kurulum ve kullanım bilgilerini barındırır.
 * [moduleinfo()](https://github.com/muhammedcamsari/opy-logger/wiki/2-Kullanım#moduleinfo-fonksiyonu)
 
 ### Opy-logger Çıktı Fonksiyonları
+* [Genel çıktı mesajları](https://github.com/muhammedcamsari/opy-logger/wiki/2-Kullanım#Çıktı-fonksiyonları)
+* [info() Fonksiyonu](https://github.com/muhammedcamsari/opy-logger/wiki/2-Kullanım#info-fonksiyonu)
+* [error() Fonksiyonu](https://github.com/muhammedcamsari/opy-logger/wiki/2-Kullanım#error-fonksiyonu)
+* [warning() Fonksiyonu](https://github.com/muhammedcamsari/opy-logger/wiki/2-Kullanım#warning-fonksiyonu)
+* [critical() Fonksiyonu](https://github.com/muhammedcamsari/opy-logger/wiki/2-Kullanım#critical-fonksiyonu)
+* [output() Fonksiyonu](https://github.com/muhammedcamsari/opy-logger/wiki/2-Kullanım#output-fonksiyonu)
+* [debug() Fonksiyonu](https://github.com/muhammedcamsari/opy-logger/wiki/2-Kullanım#debug-fonksiyonu)
