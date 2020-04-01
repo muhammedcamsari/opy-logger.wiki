@@ -84,6 +84,7 @@ Aşağıda, tüm çıktı fonksiyonlarında kullanılan argümanlar belirtilmiş
 | message | Geçerli fonksiyona bilgi mesajını bildirir. Fonksiyon içerisindeki ilk argüman olmalıdır ve değer eklenmesi zorunludur. Burada belirtilen metinler çıktı olarak döner. `message` argümanını fonksiyona eklemek zorunda değilsiniz. |
 | category | Çıktıları sınıflandırmak için kategori ekleyebilirsiniz. Fonksiyon içerisindeki ikinci argüman olmalıdır ve eklenmesi zorunlu değildir. `category ` argümanını fonksiyona eklemek zorunda değilsiniz. |
 | date | Çıktılardaki tarih durumunu belirtir. Varsayılan olarak çıktılarda tarih görüntülenir. Fonksiyon içerisindeki üçüncü argüman olmalıdır ve eklenmesi zorunlu değildir. `date ` argümanını fonksiyona eklemek zorunda değilsiniz. **True**: tarih görüntülensin, (varsayılan) **False**, tarih görüntülenmesin. |
+| hide | Çıktıların görüntülenmeden log dosyasına yazdırılmasıyla ilgili ilgili seçeceği belirtir. Fonksiyon içerisinde dördüncü argüman olmalıdır ve eklenmesi zorunlu değildir. **True**: çıktı gizlensin, **False** çıktılar gizlenmesin. Varsayılan olarak çıktılar görüntülenir.
 
 ### info() Fonksiyonu
 Çıktı fonksiyonlarından birisidir. Bilgi mesajlarını yazdırmak için kullanılır. Mavi renkle vurgulanmıştır.
@@ -94,6 +95,8 @@ Aşağıda örnek kod satırları bulunmaktadır.
 
 `log.info('Bu bir bilgi mesajıdır.', 'KATEGORI', False)`
 
+`log.info('Bu bir bilgi mesajıdır.', 'KATEGORI', False, False)`
+
 ### error() Fonksiyonu
 Hata mesajlarını yazdırmak için kullanılır. Kırmızı renkle vurgulanmıştır.
 
@@ -102,6 +105,8 @@ Aşağıda örnek kod satırları bulunmaktadır.
 `log.error('Bu bir hata mesajıdır.', False)`
 
 `log.error(message='Bu bir hata mesajıdır.', category='Kategori', date=True)`
+
+`log.error(message='Bu bir hata mesajıdır.', category='Kategori', date=True, hide=True)`
 
 ### warning() Fonksiyonu
 Uyarı mesajlarını yazdırmak için kullanılır. Sarı renkle vurgulanmıştır.
